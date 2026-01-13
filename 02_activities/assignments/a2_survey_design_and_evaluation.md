@@ -21,6 +21,54 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
+1. Sample type: cross-sectional
+2. Sample size: 50,000 respondents
+3. Target population: all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions
+4. Sampling frame: household with a telephone
+5. Survey mode(s): electronic questionaire or computer assisted telephone interviewing
+6. Timeline: past 12 month before interview date
+7. Response rate: 41.9%
+8. Weights: weighting was used to make the sample more representative of the target population
+9. Data processing: manual and automatic edits were preformed, a seried of checks was run to ensure correct values.
+10. Cleaning, imputation, etc: some missing values were imputed, surveys were linked to tax data to help with imputation
+11. Sources of error:  non-response bias, coverage error
+12. Limitations, known biases, etc: household without a phone were not included
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234 
+
+
+# Your Changes
+
+## Part A - Survey Design: 
+
+The number of your chosen topic: `1`
+
+Describe the purpose of your survey:
+```
+To understand why there is a high level of turnover in entry and lower-level positions and what changes can be implimented
+```
+
+Describe your target population, sampling frame, sampling units, and observational units:
+```
+target population: All entry and lower level employees
+sampling frame: actively working entry and lower level employees (eg: not on leave)
+sampling units: all departments
+observational units: randomly selected individuals within each department
+```
+
+Your 5-10 question survey:
+```
+1. how satisfied are you with your current role? (very satisfied, satisfied, neutral, unsatisfied, very unsatisfied)
+2. do you feel like you have enough time to complete the work assigned to you? (always, sometimes, never, not applicable)
+3. how satisfied are you with your pay for the work you do? (very satisfied, satisfied, neutral, unsatisfied, very unsatisfied)
+4. what are the top qualities you look for when applying for a job? Select all that apply (pay, benefits, workload, company culture, flexible schedule, remote work, job security, other)
+5. If there anything the company should do to imrpove job satisfaction? (open ended)
+```
+
+## Part B - Survey Evaluation:
+
+Identify and describe survey features:
+
+```
 1. Sample type
 2. Sample size
 3. Target population
@@ -34,44 +82,6 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 11. Sources of error
 12. Limitations, known biases, etc
 13. Link to documentation and any additional sources used
-
-
-# Your Changes
-
-## Part A - Survey Design: 
-
-The number of your chosen topic: `#`
-
-Describe the purpose of your survey:
-```
-write your answer here...
-```
-
-Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
-
-Your 5-10 question survey:
-```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
-
-## Part B - Survey Evaluation:
-
-Identify and describe survey features:
-
-```
-write your answer here
 ```
 
 ## Rubric
