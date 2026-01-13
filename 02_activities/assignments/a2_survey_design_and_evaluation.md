@@ -21,19 +21,19 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type: cross-sectional
-2. Sample size: 50,000 respondents
-3. Target population: all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions
-4. Sampling frame: household with a telephone
-5. Survey mode(s): electronic questionaire or computer assisted telephone interviewing
-6. Timeline: past 12 month before interview date
-7. Response rate: 41.9%
-8. Weights: weighting was used to make the sample more representative of the target population
-9. Data processing: manual and automatic edits were preformed, a seried of checks was run to ensure correct values.
-10. Cleaning, imputation, etc: some missing values were imputed, surveys were linked to tax data to help with imputation
-11. Sources of error:  non-response bias, coverage error
-12. Limitations, known biases, etc: household without a phone were not included
-13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234 
+1. Sample type
+2. Sample size
+3. Target population
+4. Sampling frame
+5. Survey mode(s) 
+6. Timeline
+7. Response rate
+8. Weights
+9. Data processing
+10. Cleaning, imputation, etc
+11. Sources of error
+12. Limitations, known biases, etc
+13. Link to documentation and any additional sources used
 
 
 # Your Changes
@@ -69,19 +69,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-1. Sample type
-2. Sample size
-3. Target population
-4. Sampling frame
-5. Survey mode(s) 
-6. Timeline
-7. Response rate
-8. Weights
-9. Data processing
-10. Cleaning, imputation, etc
-11. Sources of error
-12. Limitations, known biases, etc
-13. Link to documentation and any additional sources used
+1. Sample type: cross-sectional
+2. Sample size: 50,000 respondents
+3. Target population: all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions
+4. Sampling frame: household with a telephone
+5. Survey mode(s): electronic questionaire or computer assisted telephone interviewing
+6. Timeline: past 12 month before interview date
+7. Response rate: 41.9%
+8. Weights: weighting was used to make the sample more representative of the target population
+9. Data processing: manual and automatic edits were preformed, a seried of checks was run to ensure correct values.
+10. Cleaning, imputation, etc: some missing values were imputed, surveys were linked to tax data to help with imputation
+11. Sources of error:  non-response bias, coverage error
+12. Limitations, known biases, etc: household without a phone were not included
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234 
 ```
 
 ## Rubric
